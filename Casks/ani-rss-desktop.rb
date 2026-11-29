@@ -1,6 +1,6 @@
 cask "ani-rss-desktop" do
-  version "0.6.4"
-  sha256 "179ce4cb826b82f23d3f46cbb569f924fff84fba343b353b0b76864f5d37a3bc"
+  version "0.6.5"
+  sha256 "5a0ac4dd6caf2da4c87e14d7ed6167e0cd08b69f7319fc9b14642e13e068c760"
 
   url "https://github.com/wushuo894/ani-rss-desktop/releases/download/v#{version}/ani-rss-desktop-#{version}-arm64.dmg"
   name "ANI-RSS Desktop"
