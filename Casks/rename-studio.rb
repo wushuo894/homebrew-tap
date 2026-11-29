@@ -1,6 +1,6 @@
 cask "rename-studio" do
   version "0.2.2"
-  sha256 "c1310d806b87b482d2e977e30347e0942f9c51753c4df4401e5557b517115047"
+  sha256 "0b1df697931711943f699eff897f3f4920b06cbd58e4a1b06b8e154398f4b1ad"
 
   url "https://github.com/wushuo894/rename-studio/releases/download/v#{version}/rename-studio-#{version}-arm64.dmg"
   name "Rename Studio"
